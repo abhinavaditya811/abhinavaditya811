@@ -15,7 +15,7 @@ From my first C++ class in 11th grade to building AI systems at scale, I've been
 
 **What I'm building right now.**
 
-<!-- CURRENT:START -->Most of my public work goes to **[settl-web](https://github.com/settldown/settl-web)**, an Astro site deployed on Vercel. I mostly work on how it ships and runs: a staging environment with repo checks, images served through CloudFront, and a booking form built around Calendly. Lately I've also been tidying the sitemap for search.<!-- CURRENT:END -->
+<!-- CURRENT:START -->Most of my public work goes into my **[portfolio site](https://github.com/abhinavaditya811/abhinav-portfolio)**, a TypeScript site where each project gets its own page and a weekly job pulls in my GitHub activity. Alongside it I'm building **[Coo](https://github.com/abhinavaditya811/coo)**, a kernel that turns a natural-language request into an ordered plan of pre-defined capabilities and runs them on a Mac over HTTP. The model only picks capabilities and fills in their parameters. It never writes the code that runs, so there is no script-injection surface.<!-- CURRENT:END -->
 
 Beyond tech, I bring leadership experience as a former sports captain and competitive athlete. Whether training for marathons or diving into the latest AI research, I approach every challenge with analytical thinking and determination.
 
@@ -26,19 +26,21 @@ I **thrive** at the intersection of AI, data engineering, and product developmen
 <!-- ACTIVITY:START -->
 ## 🗓️ What I'm Working On
 
-*Nov 23 to Nov 30, 2026*
+*Dec 7 to Dec 14, 2026*
 
-This week went almost entirely into settl-web, a site in the settldown org that I contribute to. I opened seven pull requests there: a Calendly-style booking form, a sitemap tweak for SEO, moving images onto CloudFront, some image updates, and a staging merge back to main. I also reviewed one PR.
+Most of the week went into my portfolio site. I synced it with my resume, added a page for each project that a weekly GitHub job keeps up to date, and set up CI to run type-checks, tests and the build on every push to main. I also did smaller work on SLAM, where I reorganized the file structure and added a summary for checking results, and on Coo, which got a public project page served from docs/.
 
-**Open source and other repos**
+**My projects**
 
-- **[settldown/settl-web](https://github.com/settldown/settl-web)**: 2 commits, 7 PRs, 1 review · *Staging (#13)*
+- **[abhinavaditya811/abhinav-portfolio](https://github.com/abhinavaditya811/abhinav-portfolio)**: 6 commits · *Sync portfolio with resume and show weekly GitHub activity*
+- **[abhinavaditya811/SLAM](https://github.com/abhinavaditya811/SLAM)**: 3 commits, 1 PR · *made changes to run.py; added summary to verify results*
+- **[abhinavaditya811/coo](https://github.com/abhinavaditya811/coo)**: 3 commits · *Add the public project page, served from docs/*
 
-**Languages:** Astro · Python
+**Languages:** TypeScript · Python
 
-<sub>All time: contributions to **10** repositories I don't own, including [HKUDS/nanobot](https://github.com/HKUDS/nanobot), [asreview/asreview](https://github.com/asreview/asreview), [caipe-io/ai-platform-engineering](https://github.com/caipe-io/ai-platform-engineering).</sub>
+<sub>All time: contributions to **7** repositories I don't own, including [HKUDS/nanobot](https://github.com/HKUDS/nanobot), [asreview/asreview](https://github.com/asreview/asreview), [caipe-io/ai-platform-engineering](https://github.com/caipe-io/ai-platform-engineering).</sub>
 
-<sub>Updated automatically, last run Nov 30, 2026</sub>
+<sub>Updated automatically, last run Dec 14, 2026</sub>
 <!-- ACTIVITY:END -->
 
 ## 📈 Annual Activity
